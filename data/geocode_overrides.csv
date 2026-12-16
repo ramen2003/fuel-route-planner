@@ -1,0 +1,129 @@
+city,state,lat,lon,source
+Eastaboga,AL,33.605937,-86.021359,nominatim
+Fackler,AL,34.792583,-85.909977,nominatim
+Irvington,AL,30.506862,-88.233892,nominatim
+Knoxville,AL,33.591772,-85.897188,nominatim
+Hot Springs National Park,AR,34.529071,-93.030140,nominatim
+West Helena,AR,34.544012,-90.642619,nominatim
+Willow Beach,AZ,35.869780,-114.660065,nominatim
+Canon City,CO,38.442251,-105.234880,nominatim
+Dumont,CO,39.764689,-105.600337,nominatim
+Milldale,CT,41.566137,-72.899967,nominatim
+Saint Johns,FL,29.903228,-81.414547,nominatim
+Summerfield,FL,29.008592,-82.034809,nominatim
+Ellabell,GA,32.123537,-81.485667,nominatim
+Ellenwood,GA,33.610110,-84.287978,nominatim
+Fortson,GA,33.377891,-84.288812,nominatim
+Midland,GA,32.574861,-84.827152,nominatim
+Rabun Gap,GA,34.957214,-83.386454,nominatim
+Rising Fawn,GA,34.760079,-85.531076,nominatim
+Edwards,IL,40.745870,-89.744270,nominatim
+Grovertown,IN,41.375043,-86.504734,nominatim
+Saint Croix,IN,38.223953,-86.586339,nominatim
+Glendale,KY,37.601728,-85.905519,nominatim
+Isom,KY,37.187876,-82.898772,nominatim
+Middlesboro,KY,36.607297,-83.714332,nominatim
+Pendleton,KY,38.462288,-85.303568,nominatim
+Waddy,KY,38.137015,-85.074398,nominatim
+Bethany,LA,32.373768,-94.037965,nominatim
+Newton Lower Falls,MA,42.325800,-71.256341,nominatim
+North Billerica,MA,42.585262,-71.287764,nominatim
+North Oxford,MA,42.150095,-71.868405,nominatim
+Curtis Bay,MD,39.225219,-76.590031,nominatim
+Hunt Valley,MD,39.492261,-76.658953,nominatim
+Millersville,MD,39.059554,-76.648022,nominatim
+Newburg,MD,38.377348,-76.953305,nominatim
+Nottingham,MD,39.363996,-76.452184,nominatim
+Westover,MD,38.124011,-75.706317,nominatim
+Middleton,MI,43.183366,-84.708889,nominatim
+New Boston,MI,42.162541,-83.402989,nominatim
+Newport,MI,42.002267,-83.308542,nominatim
+Ottawa Lake,MI,41.764152,-83.749387,nominatim
+Sawyer,MI,41.885321,-86.589467,nominatim
+Smiths Creek,MI,42.913919,-82.603808,nominatim
+Bois D Arc,MO,37.256438,-93.507696,nominatim
+Ridgedale,MO,36.503954,-93.223792,nominatim
+Belden,MS,34.310383,-88.788389,nominatim
+Lawrence,MS,32.325144,-89.232839,nominatim
+Milltown,MT,46.871295,-113.881719,nominatim
+Candler,NC,35.544436,-82.683803,nominatim
+Hamptonville,NC,36.098468,-80.760345,nominatim
+Linwood,NC,35.750694,-80.317831,nominatim
+Supply,NC,34.017672,-78.267499,nominatim
+Winnabow,NC,34.149337,-78.093605,nominatim
+Grassy Butte,ND,47.392514,-103.247966,nominatim
+West Chesterfield,NH,42.904248,-72.515645,nominatim
+Elizabethport,NJ,40.650103,-74.187089,nominatim
+Casa Blanca,NM,35.046318,-107.471394,nominatim
+Clines Corners,NM,35.009498,-105.669180,nominatim
+Pueblo Of Acoma,NM,34.896060,-107.581975,nominatim
+Tinnie,NM,33.370556,-105.226367,nominatim
+Jean,NV,35.778857,-115.324382,nominatim
+Castle Creek,NY,42.227575,-75.918253,nominatim
+Gansevoort,NY,43.196205,-73.651397,nominatim
+Glenmont,NY,42.604802,-73.769566,nominatim
+Harpursville,NY,42.178412,-75.624630,nominatim
+Hogansburg,NY,44.973936,-74.663242,nominatim
+Irving,NY,42.567559,-79.112817,nominatim
+New Hampton,NY,41.409866,-74.411744,nominatim
+West Coxsackie,NY,42.360640,-73.816792,nominatim
+Alvada,OH,41.050332,-83.401869,nominatim
+Diamond,OH,41.098946,-81.022871,nominatim
+North Jackson,OH,41.100127,-80.857174,nominatim
+Pryor,OK,36.308428,-95.316914,nominatim
+Blakeslee,PA,41.092513,-75.592668,nominatim
+Breezewood,PA,39.999012,-78.240422,nominatim
+Brogue,PA,39.872355,-76.484639,nominatim
+Drums,PA,41.018139,-75.994925,nominatim
+Etters,PA,40.224591,-76.898081,nominatim
+Feasterville Trevose,PA,40.148406,-74.993473,nominatim
+Greentown,PA,41.321755,-75.305459,nominatim
+Lake Ariel,PA,41.453975,-75.382681,nominatim
+Middlebury Center,PA,41.843684,-77.274420,nominatim
+Monroeton,PA,41.712575,-76.474665,nominatim
+Tafton,PA,41.404534,-75.182953,nominatim
+Waterfall,PA,40.127583,-78.062782,nominatim
+Leesville,SC,33.916532,-81.513437,nominatim
+Round O,SC,32.937115,-80.540935,nominatim
+Antioch,TN,36.060060,-86.672219,nominatim
+Cedar Grove,TN,36.251720,-86.527772,nominatim
+Denmark,TN,35.532855,-89.003952,nominatim
+Hartford,TN,35.816765,-83.143207,nominatim
+Heiskell,TN,36.081816,-84.053982,nominatim
+Hurricane Mills,TN,35.971174,-87.781969,nominatim
+Joelton,TN,36.313108,-86.865277,nominatim
+Kodak,TN,35.974532,-83.626840,nominatim
+Pioneer,TN,36.417580,-84.314099,nominatim
+Chappell Hill,TX,30.141529,-96.256719,nominatim
+Hankamer,TX,29.858276,-94.626862,nominatim
+Lenorah,TX,32.304560,-101.876248,nominatim
+Maxwell,TX,29.881897,-97.795642,nominatim
+Orla,TX,31.825015,-103.909010,nominatim
+Roans Prairie,TX,30.583655,-95.943324,nominatim
+Wall,TX,31.374346,-100.303660,nominatim
+Chesterfield,VA,37.377793,-77.504670,nominatim
+Clear Brook,VA,39.256491,-78.096111,nominatim
+Cross Junction,VA,39.320378,-78.293338,nominatim
+Doswell,VA,37.860140,-77.464149,nominatim
+Gladstone,VA,37.546809,-78.849462,nominatim
+Gum Spring,VA,37.775526,-77.896811,nominatim
+Henrico,VA,37.629476,-77.518903,nominatim
+Lambsburg,VA,36.585408,-80.761182,nominatim
+Lanexa,VA,37.423757,-76.901075,nominatim
+Providence Forge,VA,37.442426,-77.043958,nominatim
+Quinton,VA,37.532789,-77.115445,nominatim
+Raphine,VA,37.937355,-79.232810,nominatim
+Rockville,VA,37.725978,-77.678324,nominatim
+Rosedale,VA,36.959278,-81.931235,nominatim
+Ruther Glen,VA,37.940875,-77.461865,nominatim
+Skippers,VA,36.611817,-77.546646,nominatim
+Townsend,VA,37.184981,-75.958473,nominatim
+Troy,VA,37.950974,-78.246393,nominatim
+Woodford,VA,38.113189,-77.408871,nominatim
+Colgate,WI,43.192830,-88.206774,nominatim
+Franksville,WI,42.760019,-87.913413,nominatim
+Larsen,WI,44.191650,-88.623999,nominatim
+Ivydale,WV,38.310097,-81.704569,nominatim
+Kearneysville,WV,39.388156,-77.885552,nominatim
+Mount Nebo,WV,39.602305,-79.707830,nominatim
+Teays,WV,38.441757,-81.952912,nominatim
